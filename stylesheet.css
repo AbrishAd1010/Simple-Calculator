@@ -1,6 +1,15 @@
 body{
     font-size: 62.5%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   align-items: center;
+}
+.calculator {
     margin: 5rem;
+    width: 700px;
+    height: 70vh;
 }
 button {
     margin: 0px;
